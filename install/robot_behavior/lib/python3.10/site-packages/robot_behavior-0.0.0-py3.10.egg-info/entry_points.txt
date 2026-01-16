@@ -1,0 +1,3 @@
+[console_scripts]
+patrol_mission = robot_behavior.patrol_mission:main
+

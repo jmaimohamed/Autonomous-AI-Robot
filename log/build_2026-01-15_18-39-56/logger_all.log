@@ -1,0 +1,384 @@
+[0.276s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.277s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x752d36890040>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x752d36857b20>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x752d36857b20>>, mixin_verb=('build',))
+[0.738s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.739s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.740s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.740s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.740s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.740s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.740s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/jmaaix/autonomous_ai_robot'
+[0.740s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.742s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.742s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.743s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.743s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.743s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.744s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.745s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.746s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.867s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.867s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.868s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.868s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.869s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.870s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.870s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.871s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.872s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.872s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.873s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.873s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.874s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.874s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.875s] Level 1:colcon.colcon_core.package_identification:_identify(runs) by extensions ['ignore', 'ignore_ament_install']
+[0.875s] Level 1:colcon.colcon_core.package_identification:_identify(runs) by extension 'ignore'
+[0.876s] Level 1:colcon.colcon_core.package_identification:_identify(runs) by extension 'ignore_ament_install'
+[0.876s] Level 1:colcon.colcon_core.package_identification:_identify(runs) by extensions ['colcon_pkg']
+[0.876s] Level 1:colcon.colcon_core.package_identification:_identify(runs) by extension 'colcon_pkg'
+[0.877s] Level 1:colcon.colcon_core.package_identification:_identify(runs) by extensions ['colcon_meta']
+[0.877s] Level 1:colcon.colcon_core.package_identification:_identify(runs) by extension 'colcon_meta'
+[0.877s] Level 1:colcon.colcon_core.package_identification:_identify(runs) by extensions ['ros']
+[0.878s] Level 1:colcon.colcon_core.package_identification:_identify(runs) by extension 'ros'
+[0.878s] Level 1:colcon.colcon_core.package_identification:_identify(runs) by extensions ['cmake', 'python']
+[0.879s] Level 1:colcon.colcon_core.package_identification:_identify(runs) by extension 'cmake'
+[0.879s] Level 1:colcon.colcon_core.package_identification:_identify(runs) by extension 'python'
+[0.881s] Level 1:colcon.colcon_core.package_identification:_identify(runs) by extensions ['python_setup_py']
+[0.881s] Level 1:colcon.colcon_core.package_identification:_identify(runs) by extension 'python_setup_py'
+[0.882s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect) by extensions ['ignore', 'ignore_ament_install']
+[0.884s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect) by extension 'ignore'
+[0.885s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect) by extension 'ignore_ament_install'
+[0.885s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect) by extensions ['colcon_pkg']
+[0.886s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect) by extension 'colcon_pkg'
+[0.887s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect) by extensions ['colcon_meta']
+[0.887s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect) by extension 'colcon_meta'
+[0.887s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect) by extensions ['ros']
+[0.887s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect) by extension 'ros'
+[0.888s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect) by extensions ['cmake', 'python']
+[0.888s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect) by extension 'cmake'
+[0.888s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect) by extension 'python'
+[0.889s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect) by extensions ['python_setup_py']
+[0.889s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect) by extension 'python_setup_py'
+[0.890s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect/predict) by extensions ['ignore', 'ignore_ament_install']
+[0.890s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect/predict) by extension 'ignore'
+[0.890s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect/predict) by extension 'ignore_ament_install'
+[0.890s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect/predict) by extensions ['colcon_pkg']
+[0.891s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect/predict) by extension 'colcon_pkg'
+[0.891s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect/predict) by extensions ['colcon_meta']
+[0.891s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect/predict) by extension 'colcon_meta'
+[0.892s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect/predict) by extensions ['ros']
+[0.892s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect/predict) by extension 'ros'
+[0.893s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect/predict) by extensions ['cmake', 'python']
+[0.893s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect/predict) by extension 'cmake'
+[0.894s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect/predict) by extension 'python'
+[0.895s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect/predict) by extensions ['python_setup_py']
+[0.895s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect/predict) by extension 'python_setup_py'
+[0.896s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect/predict2) by extensions ['ignore', 'ignore_ament_install']
+[0.896s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect/predict2) by extension 'ignore'
+[0.896s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect/predict2) by extension 'ignore_ament_install'
+[0.897s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect/predict2) by extensions ['colcon_pkg']
+[0.897s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect/predict2) by extension 'colcon_pkg'
+[0.897s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect/predict2) by extensions ['colcon_meta']
+[0.897s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect/predict2) by extension 'colcon_meta'
+[0.897s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect/predict2) by extensions ['ros']
+[0.897s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect/predict2) by extension 'ros'
+[0.897s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect/predict2) by extensions ['cmake', 'python']
+[0.898s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect/predict2) by extension 'cmake'
+[0.898s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect/predict2) by extension 'python'
+[0.898s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect/predict2) by extensions ['python_setup_py']
+[0.898s] Level 1:colcon.colcon_core.package_identification:_identify(runs/detect/predict2) by extension 'python_setup_py'
+[0.898s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.898s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.899s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.899s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.899s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.899s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.899s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.899s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.899s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.900s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.900s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.900s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.900s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.900s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.901s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_behavior) by extensions ['ignore', 'ignore_ament_install']
+[0.902s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_behavior) by extension 'ignore'
+[0.902s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_behavior) by extension 'ignore_ament_install'
+[0.903s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_behavior) by extensions ['colcon_pkg']
+[0.903s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_behavior) by extension 'colcon_pkg'
+[0.904s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_behavior) by extensions ['colcon_meta']
+[0.904s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_behavior) by extension 'colcon_meta'
+[0.905s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_behavior) by extensions ['ros']
+[0.905s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_behavior) by extension 'ros'
+[0.914s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_behavior' with type 'ros.ament_python' and name 'robot_behavior'
+[0.915s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['ignore', 'ignore_ament_install']
+[0.915s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'ignore'
+[0.916s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'ignore_ament_install'
+[0.917s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['colcon_pkg']
+[0.918s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'colcon_pkg'
+[0.918s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['colcon_meta']
+[0.918s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'colcon_meta'
+[0.918s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['ros']
+[0.918s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'ros'
+[0.920s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_description' with type 'ros.ament_python' and name 'robot_description'
+[0.921s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_gazebo) by extensions ['ignore', 'ignore_ament_install']
+[0.921s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_gazebo) by extension 'ignore'
+[0.921s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_gazebo) by extension 'ignore_ament_install'
+[0.921s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_gazebo) by extensions ['colcon_pkg']
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_gazebo) by extension 'colcon_pkg'
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_gazebo) by extensions ['colcon_meta']
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_gazebo) by extension 'colcon_meta'
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_gazebo) by extensions ['ros']
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_gazebo) by extension 'ros'
+[0.923s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_gazebo' with type 'ros.ament_python' and name 'robot_gazebo'
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_navigation) by extensions ['ignore', 'ignore_ament_install']
+[0.924s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_navigation) by extension 'ignore'
+[0.924s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_navigation) by extension 'ignore_ament_install'
+[0.924s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_navigation) by extensions ['colcon_pkg']
+[0.925s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_navigation) by extension 'colcon_pkg'
+[0.926s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_navigation) by extensions ['colcon_meta']
+[0.927s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_navigation) by extension 'colcon_meta'
+[0.927s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_navigation) by extensions ['ros']
+[0.927s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_navigation) by extension 'ros'
+[0.930s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_navigation' with type 'ros.ament_python' and name 'robot_navigation'
+[0.930s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_perception) by extensions ['ignore', 'ignore_ament_install']
+[0.931s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_perception) by extension 'ignore'
+[0.931s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_perception) by extension 'ignore_ament_install'
+[0.932s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_perception) by extensions ['colcon_pkg']
+[0.932s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_perception) by extension 'colcon_pkg'
+[0.932s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_perception) by extensions ['colcon_meta']
+[0.932s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_perception) by extension 'colcon_meta'
+[0.933s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_perception) by extensions ['ros']
+[0.934s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_perception) by extension 'ros'
+[0.936s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_perception' with type 'ros.ament_python' and name 'robot_perception'
+[0.937s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.937s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.937s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.937s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.937s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[1.038s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[1.038s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[1.045s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 4 installed packages in /home/jmaaix/ros2_ws/install
+[1.046s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 4 installed packages in /home/jmaaix/install
+[1.051s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 388 installed packages in /opt/ros/humble
+[1.064s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[1.279s] Level 5:colcon.colcon_core.verb:set package 'robot_behavior' build argument 'cmake_args' from command line to 'None'
+[1.280s] Level 5:colcon.colcon_core.verb:set package 'robot_behavior' build argument 'cmake_target' from command line to 'None'
+[1.280s] Level 5:colcon.colcon_core.verb:set package 'robot_behavior' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.280s] Level 5:colcon.colcon_core.verb:set package 'robot_behavior' build argument 'cmake_clean_cache' from command line to 'False'
+[1.281s] Level 5:colcon.colcon_core.verb:set package 'robot_behavior' build argument 'cmake_clean_first' from command line to 'False'
+[1.281s] Level 5:colcon.colcon_core.verb:set package 'robot_behavior' build argument 'cmake_force_configure' from command line to 'False'
+[1.281s] Level 5:colcon.colcon_core.verb:set package 'robot_behavior' build argument 'ament_cmake_args' from command line to 'None'
+[1.281s] Level 5:colcon.colcon_core.verb:set package 'robot_behavior' build argument 'catkin_cmake_args' from command line to 'None'
+[1.281s] Level 5:colcon.colcon_core.verb:set package 'robot_behavior' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.281s] DEBUG:colcon.colcon_core.verb:Building package 'robot_behavior' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jmaaix/autonomous_ai_robot/build/robot_behavior', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jmaaix/autonomous_ai_robot/install/robot_behavior', 'merge_install': False, 'path': '/home/jmaaix/autonomous_ai_robot/src/robot_behavior', 'symlink_install': False, 'test_result_base': None}
+[1.283s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_args' from command line to 'None'
+[1.283s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_target' from command line to 'None'
+[1.283s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.283s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_clean_cache' from command line to 'False'
+[1.283s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_clean_first' from command line to 'False'
+[1.284s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_force_configure' from command line to 'False'
+[1.284s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'ament_cmake_args' from command line to 'None'
+[1.284s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'catkin_cmake_args' from command line to 'None'
+[1.284s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.284s] DEBUG:colcon.colcon_core.verb:Building package 'robot_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jmaaix/autonomous_ai_robot/build/robot_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jmaaix/autonomous_ai_robot/install/robot_description', 'merge_install': False, 'path': '/home/jmaaix/autonomous_ai_robot/src/robot_description', 'symlink_install': False, 'test_result_base': None}
+[1.288s] Level 5:colcon.colcon_core.verb:set package 'robot_gazebo' build argument 'cmake_args' from command line to 'None'
+[1.289s] Level 5:colcon.colcon_core.verb:set package 'robot_gazebo' build argument 'cmake_target' from command line to 'None'
+[1.289s] Level 5:colcon.colcon_core.verb:set package 'robot_gazebo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.289s] Level 5:colcon.colcon_core.verb:set package 'robot_gazebo' build argument 'cmake_clean_cache' from command line to 'False'
+[1.289s] Level 5:colcon.colcon_core.verb:set package 'robot_gazebo' build argument 'cmake_clean_first' from command line to 'False'
+[1.289s] Level 5:colcon.colcon_core.verb:set package 'robot_gazebo' build argument 'cmake_force_configure' from command line to 'False'
+[1.289s] Level 5:colcon.colcon_core.verb:set package 'robot_gazebo' build argument 'ament_cmake_args' from command line to 'None'
+[1.290s] Level 5:colcon.colcon_core.verb:set package 'robot_gazebo' build argument 'catkin_cmake_args' from command line to 'None'
+[1.290s] Level 5:colcon.colcon_core.verb:set package 'robot_gazebo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.290s] DEBUG:colcon.colcon_core.verb:Building package 'robot_gazebo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jmaaix/autonomous_ai_robot/build/robot_gazebo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jmaaix/autonomous_ai_robot/install/robot_gazebo', 'merge_install': False, 'path': '/home/jmaaix/autonomous_ai_robot/src/robot_gazebo', 'symlink_install': False, 'test_result_base': None}
+[1.292s] Level 5:colcon.colcon_core.verb:set package 'robot_navigation' build argument 'cmake_args' from command line to 'None'
+[1.292s] Level 5:colcon.colcon_core.verb:set package 'robot_navigation' build argument 'cmake_target' from command line to 'None'
+[1.292s] Level 5:colcon.colcon_core.verb:set package 'robot_navigation' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.292s] Level 5:colcon.colcon_core.verb:set package 'robot_navigation' build argument 'cmake_clean_cache' from command line to 'False'
+[1.292s] Level 5:colcon.colcon_core.verb:set package 'robot_navigation' build argument 'cmake_clean_first' from command line to 'False'
+[1.292s] Level 5:colcon.colcon_core.verb:set package 'robot_navigation' build argument 'cmake_force_configure' from command line to 'False'
+[1.292s] Level 5:colcon.colcon_core.verb:set package 'robot_navigation' build argument 'ament_cmake_args' from command line to 'None'
+[1.293s] Level 5:colcon.colcon_core.verb:set package 'robot_navigation' build argument 'catkin_cmake_args' from command line to 'None'
+[1.293s] Level 5:colcon.colcon_core.verb:set package 'robot_navigation' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.293s] DEBUG:colcon.colcon_core.verb:Building package 'robot_navigation' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jmaaix/autonomous_ai_robot/build/robot_navigation', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jmaaix/autonomous_ai_robot/install/robot_navigation', 'merge_install': False, 'path': '/home/jmaaix/autonomous_ai_robot/src/robot_navigation', 'symlink_install': False, 'test_result_base': None}
+[1.294s] Level 5:colcon.colcon_core.verb:set package 'robot_perception' build argument 'cmake_args' from command line to 'None'
+[1.294s] Level 5:colcon.colcon_core.verb:set package 'robot_perception' build argument 'cmake_target' from command line to 'None'
+[1.294s] Level 5:colcon.colcon_core.verb:set package 'robot_perception' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.294s] Level 5:colcon.colcon_core.verb:set package 'robot_perception' build argument 'cmake_clean_cache' from command line to 'False'
+[1.294s] Level 5:colcon.colcon_core.verb:set package 'robot_perception' build argument 'cmake_clean_first' from command line to 'False'
+[1.294s] Level 5:colcon.colcon_core.verb:set package 'robot_perception' build argument 'cmake_force_configure' from command line to 'False'
+[1.294s] Level 5:colcon.colcon_core.verb:set package 'robot_perception' build argument 'ament_cmake_args' from command line to 'None'
+[1.294s] Level 5:colcon.colcon_core.verb:set package 'robot_perception' build argument 'catkin_cmake_args' from command line to 'None'
+[1.294s] Level 5:colcon.colcon_core.verb:set package 'robot_perception' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.295s] DEBUG:colcon.colcon_core.verb:Building package 'robot_perception' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jmaaix/autonomous_ai_robot/build/robot_perception', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jmaaix/autonomous_ai_robot/install/robot_perception', 'merge_install': False, 'path': '/home/jmaaix/autonomous_ai_robot/src/robot_perception', 'symlink_install': False, 'test_result_base': None}
+[1.295s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[1.301s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[1.302s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/jmaaix/autonomous_ai_robot/src/robot_behavior' with build type 'ament_python'
+[1.303s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_behavior', 'ament_prefix_path')
+[1.313s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[1.314s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jmaaix/autonomous_ai_robot/install/robot_behavior/share/robot_behavior/hook/ament_prefix_path.ps1'
+[1.320s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jmaaix/autonomous_ai_robot/install/robot_behavior/share/robot_behavior/hook/ament_prefix_path.dsv'
+[1.321s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jmaaix/autonomous_ai_robot/install/robot_behavior/share/robot_behavior/hook/ament_prefix_path.sh'
+[1.323s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.324s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.340s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/jmaaix/autonomous_ai_robot/src/robot_description' with build type 'ament_python'
+[1.342s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_description', 'ament_prefix_path')
+[1.343s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jmaaix/autonomous_ai_robot/install/robot_description/share/robot_description/hook/ament_prefix_path.ps1'
+[1.346s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jmaaix/autonomous_ai_robot/install/robot_description/share/robot_description/hook/ament_prefix_path.dsv'
+[1.348s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jmaaix/autonomous_ai_robot/install/robot_description/share/robot_description/hook/ament_prefix_path.sh'
+[1.354s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.355s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.370s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/jmaaix/autonomous_ai_robot/src/robot_gazebo' with build type 'ament_python'
+[1.371s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_gazebo', 'ament_prefix_path')
+[1.372s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jmaaix/autonomous_ai_robot/install/robot_gazebo/share/robot_gazebo/hook/ament_prefix_path.ps1'
+[1.376s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jmaaix/autonomous_ai_robot/install/robot_gazebo/share/robot_gazebo/hook/ament_prefix_path.dsv'
+[1.379s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jmaaix/autonomous_ai_robot/install/robot_gazebo/share/robot_gazebo/hook/ament_prefix_path.sh'
+[1.381s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.382s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.398s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/jmaaix/autonomous_ai_robot/src/robot_navigation' with build type 'ament_python'
+[1.399s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_navigation', 'ament_prefix_path')
+[1.401s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jmaaix/autonomous_ai_robot/install/robot_navigation/share/robot_navigation/hook/ament_prefix_path.ps1'
+[1.405s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jmaaix/autonomous_ai_robot/install/robot_navigation/share/robot_navigation/hook/ament_prefix_path.dsv'
+[1.407s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jmaaix/autonomous_ai_robot/install/robot_navigation/share/robot_navigation/hook/ament_prefix_path.sh'
+[1.410s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.410s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.431s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/jmaaix/autonomous_ai_robot/src/robot_perception' with build type 'ament_python'
+[1.432s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_perception', 'ament_prefix_path')
+[1.437s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jmaaix/autonomous_ai_robot/install/robot_perception/share/robot_perception/hook/ament_prefix_path.ps1'
+[1.444s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jmaaix/autonomous_ai_robot/install/robot_perception/share/robot_perception/hook/ament_prefix_path.dsv'
+[1.452s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jmaaix/autonomous_ai_robot/install/robot_perception/share/robot_perception/hook/ament_prefix_path.sh'
+[1.454s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.455s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.451s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/jmaaix/autonomous_ai_robot/src/robot_behavior'
+[2.453s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.454s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.251s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/jmaaix/autonomous_ai_robot/src/robot_description'
+[3.251s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.252s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.209s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/jmaaix/autonomous_ai_robot/src/robot_gazebo'
+[4.210s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.210s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.015s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/jmaaix/autonomous_ai_robot/src/robot_navigation'
+[5.016s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[5.016s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[6.018s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/jmaaix/autonomous_ai_robot/src/robot_perception'
+[6.020s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[6.020s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[7.474s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jmaaix/autonomous_ai_robot/src/robot_navigation': PYTHONPATH=/home/jmaaix/autonomous_ai_robot/build/robot_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jmaaix/autonomous_ai_robot/install/robot_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_navigation build --build-base /home/jmaaix/autonomous_ai_robot/build/robot_navigation/build install --record /home/jmaaix/autonomous_ai_robot/build/robot_navigation/install.log --single-version-externally-managed install_data
+[7.603s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jmaaix/autonomous_ai_robot/src/robot_gazebo': PYTHONPATH=/home/jmaaix/autonomous_ai_robot/build/robot_gazebo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jmaaix/autonomous_ai_robot/install/robot_gazebo/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_gazebo build --build-base /home/jmaaix/autonomous_ai_robot/build/robot_gazebo/build install --record /home/jmaaix/autonomous_ai_robot/build/robot_gazebo/install.log --single-version-externally-managed install_data
+[7.630s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jmaaix/autonomous_ai_robot/src/robot_behavior': PYTHONPATH=/home/jmaaix/autonomous_ai_robot/build/robot_behavior/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jmaaix/autonomous_ai_robot/install/robot_behavior/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_behavior build --build-base /home/jmaaix/autonomous_ai_robot/build/robot_behavior/build install --record /home/jmaaix/autonomous_ai_robot/build/robot_behavior/install.log --single-version-externally-managed install_data
+[7.658s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jmaaix/autonomous_ai_robot/src/robot_description': PYTHONPATH=/home/jmaaix/autonomous_ai_robot/build/robot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jmaaix/autonomous_ai_robot/install/robot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_description build --build-base /home/jmaaix/autonomous_ai_robot/build/robot_description/build install --record /home/jmaaix/autonomous_ai_robot/build/robot_description/install.log --single-version-externally-managed install_data
+[7.756s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jmaaix/autonomous_ai_robot/src/robot_perception': PYTHONPATH=/home/jmaaix/autonomous_ai_robot/build/robot_perception/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jmaaix/autonomous_ai_robot/install/robot_perception/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_perception build --build-base /home/jmaaix/autonomous_ai_robot/build/robot_perception/build install --record /home/jmaaix/autonomous_ai_robot/build/robot_perception/install.log --single-version-externally-managed install_data
+[8.244s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jmaaix/autonomous_ai_robot/src/robot_navigation' returned '0': PYTHONPATH=/home/jmaaix/autonomous_ai_robot/build/robot_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jmaaix/autonomous_ai_robot/install/robot_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_navigation build --build-base /home/jmaaix/autonomous_ai_robot/build/robot_navigation/build install --record /home/jmaaix/autonomous_ai_robot/build/robot_navigation/install.log --single-version-externally-managed install_data
+[8.250s] Level 1:colcon.colcon_core.environment:checking '/home/jmaaix/autonomous_ai_robot/install/robot_navigation' for CMake module files
+[8.252s] Level 1:colcon.colcon_core.environment:checking '/home/jmaaix/autonomous_ai_robot/install/robot_navigation' for CMake config files
+[8.253s] Level 1:colcon.colcon_core.environment:checking '/home/jmaaix/autonomous_ai_robot/install/robot_navigation/lib'
+[8.254s] Level 1:colcon.colcon_core.environment:checking '/home/jmaaix/autonomous_ai_robot/install/robot_navigation/bin'
+[8.255s] Level 1:colcon.colcon_core.environment:checking '/home/jmaaix/autonomous_ai_robot/install/robot_navigation/lib/pkgconfig/robot_navigation.pc'
+[8.255s] Level 1:colcon.colcon_core.environment:checking '/home/jmaaix/autonomous_ai_robot/install/robot_navigation/lib/python3.10/site-packages'
+[8.256s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_navigation', 'pythonpath')
+[8.256s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jmaaix/autonomous_ai_robot/install/robot_navigation/share/robot_navigation/hook/pythonpath.ps1'
+[8.258s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jmaaix/autonomous_ai_robot/install/robot_navigation/share/robot_navigation/hook/pythonpath.dsv'
+[8.260s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jmaaix/autonomous_ai_robot/install/robot_navigation/share/robot_navigation/hook/pythonpath.sh'
+[8.263s] Level 1:colcon.colcon_core.environment:checking '/home/jmaaix/autonomous_ai_robot/install/robot_navigation/bin'
+[8.263s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_navigation)
+[8.264s] INFO:colcon.colcon_core.shell:Creating package script '/home/jmaaix/autonomous_ai_robot/install/robot_navigation/share/robot_navigation/package.ps1'
+[8.266s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jmaaix/autonomous_ai_robot/install/robot_navigation/share/robot_navigation/package.dsv'
+[8.268s] INFO:colcon.colcon_core.shell:Creating package script '/home/jmaaix/autonomous_ai_robot/install/robot_navigation/share/robot_navigation/package.sh'
+[8.270s] INFO:colcon.colcon_core.shell:Creating package script '/home/jmaaix/autonomous_ai_robot/install/robot_navigation/share/robot_navigation/package.bash'
+[8.273s] INFO:colcon.colcon_core.shell:Creating package script '/home/jmaaix/autonomous_ai_robot/install/robot_navigation/share/robot_navigation/package.zsh'
+[8.276s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jmaaix/autonomous_ai_robot/install/robot_navigation/share/colcon-core/packages/robot_navigation)
+[8.328s] Level 1:colcon.colcon_core.environment:checking '/home/jmaaix/autonomous_ai_robot/install/robot_gazebo' for CMake module files
+[8.330s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jmaaix/autonomous_ai_robot/src/robot_gazebo' returned '0': PYTHONPATH=/home/jmaaix/autonomous_ai_robot/build/robot_gazebo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jmaaix/autonomous_ai_robot/install/robot_gazebo/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_gazebo build --build-base /home/jmaaix/autonomous_ai_robot/build/robot_gazebo/build install --record /home/jmaaix/autonomous_ai_robot/build/robot_gazebo/install.log --single-version-externally-managed install_data
+[8.331s] Level 1:colcon.colcon_core.environment:checking '/home/jmaaix/autonomous_ai_robot/install/robot_gazebo' for CMake config files
+[8.335s] Level 1:colcon.colcon_core.environment:checking '/home/jmaaix/autonomous_ai_robot/install/robot_gazebo/lib'
+[8.335s] Level 1:colcon.colcon_core.environment:checking '/home/jmaaix/autonomous_ai_robot/install/robot_gazebo/bin'
+[8.336s] Level 1:colcon.colcon_core.environment:checking '/home/jmaaix/autonomous_ai_robot/install/robot_gazebo/lib/pkgconfig/robot_gazebo.pc'
+[8.336s] Level 1:colcon.colcon_core.environment:checking '/home/jmaaix/autonomous_ai_robot/install/robot_gazebo/lib/python3.10/site-packages'
+[8.336s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_gazebo', 'pythonpath')
+[8.337s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jmaaix/autonomous_ai_robot/install/robot_gazebo/share/robot_gazebo/hook/pythonpath.ps1'
+[8.344s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jmaaix/autonomous_ai_robot/install/robot_gazebo/share/robot_gazebo/hook/pythonpath.dsv'
+[8.347s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jmaaix/autonomous_ai_robot/install/robot_gazebo/share/robot_gazebo/hook/pythonpath.sh'
+[8.352s] Level 1:colcon.colcon_core.environment:checking '/home/jmaaix/autonomous_ai_robot/install/robot_gazebo/bin'
+[8.352s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_gazebo)
+[8.353s] INFO:colcon.colcon_core.shell:Creating package script '/home/jmaaix/autonomous_ai_robot/install/robot_gazebo/share/robot_gazebo/package.ps1'
+[8.356s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jmaaix/autonomous_ai_robot/install/robot_gazebo/share/robot_gazebo/package.dsv'
+[8.359s] INFO:colcon.colcon_core.shell:Creating package script '/home/jmaaix/autonomous_ai_robot/install/robot_gazebo/share/robot_gazebo/package.sh'
+[8.361s] INFO:colcon.colcon_core.shell:Creating package script '/home/jmaaix/autonomous_ai_robot/install/robot_gazebo/share/robot_gazebo/package.bash'
+[8.365s] INFO:colcon.colcon_core.shell:Creating package script '/home/jmaaix/autonomous_ai_robot/install/robot_gazebo/share/robot_gazebo/package.zsh'
+[8.367s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jmaaix/autonomous_ai_robot/install/robot_gazebo/share/colcon-core/packages/robot_gazebo)
+[8.372s] Level 1:colcon.colcon_core.environment:checking '/home/jmaaix/autonomous_ai_robot/install/robot_behavior' for CMake module files
+[8.374s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jmaaix/autonomous_ai_robot/src/robot_behavior' returned '0': PYTHONPATH=/home/jmaaix/autonomous_ai_robot/build/robot_behavior/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jmaaix/autonomous_ai_robot/install/robot_behavior/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_behavior build --build-base /home/jmaaix/autonomous_ai_robot/build/robot_behavior/build install --record /home/jmaaix/autonomous_ai_robot/build/robot_behavior/install.log --single-version-externally-managed install_data
+[8.374s] Level 1:colcon.colcon_core.environment:checking '/home/jmaaix/autonomous_ai_robot/install/robot_behavior' for CMake config files
+[8.375s] Level 1:colcon.colcon_core.environment:checking '/home/jmaaix/autonomous_ai_robot/install/robot_behavior/lib'
+[8.376s] Level 1:colcon.colcon_core.environment:checking '/home/jmaaix/autonomous_ai_robot/install/robot_behavior/bin'
+[8.376s] Level 1:colcon.colcon_core.environment:checking '/home/jmaaix/autonomous_ai_robot/install/robot_behavior/lib/pkgconfig/robot_behavior.pc'
+[8.377s] Level 1:colcon.colcon_core.environment:checking '/home/jmaaix/autonomous_ai_robot/install/robot_behavior/lib/python3.10/site-packages'
+[8.377s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_behavior', 'pythonpath')
+[8.377s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jmaaix/autonomous_ai_robot/install/robot_behavior/share/robot_behavior/hook/pythonpath.ps1'
+[8.378s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jmaaix/autonomous_ai_robot/install/robot_behavior/share/robot_behavior/hook/pythonpath.dsv'
+[8.379s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jmaaix/autonomous_ai_robot/install/robot_behavior/share/robot_behavior/hook/pythonpath.sh'
+[8.380s] Level 1:colcon.colcon_core.environment:checking '/home/jmaaix/autonomous_ai_robot/install/robot_behavior/bin'
+[8.381s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_behavior)
+[8.382s] INFO:colcon.colcon_core.shell:Creating package script '/home/jmaaix/autonomous_ai_robot/install/robot_behavior/share/robot_behavior/package.ps1'
+[8.383s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jmaaix/autonomous_ai_robot/install/robot_behavior/share/robot_behavior/package.dsv'
+[8.385s] INFO:colcon.colcon_core.shell:Creating package script '/home/jmaaix/autonomous_ai_robot/install/robot_behavior/share/robot_behavior/package.sh'
+[8.386s] INFO:colcon.colcon_core.shell:Creating package script '/home/jmaaix/autonomous_ai_robot/install/robot_behavior/share/robot_behavior/package.bash'
+[8.388s] INFO:colcon.colcon_core.shell:Creating package script '/home/jmaaix/autonomous_ai_robot/install/robot_behavior/share/robot_behavior/package.zsh'
+[8.389s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jmaaix/autonomous_ai_robot/install/robot_behavior/share/colcon-core/packages/robot_behavior)
+[8.395s] Level 1:colcon.colcon_core.environment:checking '/home/jmaaix/autonomous_ai_robot/install/robot_description' for CMake module files
+[8.397s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jmaaix/autonomous_ai_robot/src/robot_description' returned '0': PYTHONPATH=/home/jmaaix/autonomous_ai_robot/build/robot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jmaaix/autonomous_ai_robot/install/robot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_description build --build-base /home/jmaaix/autonomous_ai_robot/build/robot_description/build install --record /home/jmaaix/autonomous_ai_robot/build/robot_description/install.log --single-version-externally-managed install_data
+[8.397s] Level 1:colcon.colcon_core.environment:checking '/home/jmaaix/autonomous_ai_robot/install/robot_description' for CMake config files
+[8.399s] Level 1:colcon.colcon_core.environment:checking '/home/jmaaix/autonomous_ai_robot/install/robot_description/lib'
+[8.400s] Level 1:colcon.colcon_core.environment:checking '/home/jmaaix/autonomous_ai_robot/install/robot_description/bin'
+[8.400s] Level 1:colcon.colcon_core.environment:checking '/home/jmaaix/autonomous_ai_robot/install/robot_description/lib/pkgconfig/robot_description.pc'
+[8.401s] Level 1:colcon.colcon_core.environment:checking '/home/jmaaix/autonomous_ai_robot/install/robot_description/lib/python3.10/site-packages'
+[8.401s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_description', 'pythonpath')
+[8.402s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jmaaix/autonomous_ai_robot/install/robot_description/share/robot_description/hook/pythonpath.ps1'
+[8.404s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jmaaix/autonomous_ai_robot/install/robot_description/share/robot_description/hook/pythonpath.dsv'
+[8.406s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jmaaix/autonomous_ai_robot/install/robot_description/share/robot_description/hook/pythonpath.sh'
+[8.407s] Level 1:colcon.colcon_core.environment:checking '/home/jmaaix/autonomous_ai_robot/install/robot_description/bin'
+[8.408s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_description)
+[8.408s] INFO:colcon.colcon_core.shell:Creating package script '/home/jmaaix/autonomous_ai_robot/install/robot_description/share/robot_description/package.ps1'
+[8.410s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jmaaix/autonomous_ai_robot/install/robot_description/share/robot_description/package.dsv'
+[8.412s] INFO:colcon.colcon_core.shell:Creating package script '/home/jmaaix/autonomous_ai_robot/install/robot_description/share/robot_description/package.sh'
+[8.415s] INFO:colcon.colcon_core.shell:Creating package script '/home/jmaaix/autonomous_ai_robot/install/robot_description/share/robot_description/package.bash'
+[8.417s] INFO:colcon.colcon_core.shell:Creating package script '/home/jmaaix/autonomous_ai_robot/install/robot_description/share/robot_description/package.zsh'
+[8.420s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jmaaix/autonomous_ai_robot/install/robot_description/share/colcon-core/packages/robot_description)
+[8.477s] Level 1:colcon.colcon_core.environment:checking '/home/jmaaix/autonomous_ai_robot/install/robot_perception' for CMake module files
+[8.478s] Level 1:colcon.colcon_core.environment:checking '/home/jmaaix/autonomous_ai_robot/install/robot_perception' for CMake config files
+[8.479s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jmaaix/autonomous_ai_robot/src/robot_perception' returned '0': PYTHONPATH=/home/jmaaix/autonomous_ai_robot/build/robot_perception/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jmaaix/autonomous_ai_robot/install/robot_perception/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_perception build --build-base /home/jmaaix/autonomous_ai_robot/build/robot_perception/build install --record /home/jmaaix/autonomous_ai_robot/build/robot_perception/install.log --single-version-externally-managed install_data
+[8.480s] Level 1:colcon.colcon_core.environment:checking '/home/jmaaix/autonomous_ai_robot/install/robot_perception/lib'
+[8.481s] Level 1:colcon.colcon_core.environment:checking '/home/jmaaix/autonomous_ai_robot/install/robot_perception/bin'
+[8.481s] Level 1:colcon.colcon_core.environment:checking '/home/jmaaix/autonomous_ai_robot/install/robot_perception/lib/pkgconfig/robot_perception.pc'
+[8.481s] Level 1:colcon.colcon_core.environment:checking '/home/jmaaix/autonomous_ai_robot/install/robot_perception/lib/python3.10/site-packages'
+[8.481s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_perception', 'pythonpath')
+[8.482s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jmaaix/autonomous_ai_robot/install/robot_perception/share/robot_perception/hook/pythonpath.ps1'
+[8.483s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jmaaix/autonomous_ai_robot/install/robot_perception/share/robot_perception/hook/pythonpath.dsv'
+[8.484s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jmaaix/autonomous_ai_robot/install/robot_perception/share/robot_perception/hook/pythonpath.sh'
+[8.487s] Level 1:colcon.colcon_core.environment:checking '/home/jmaaix/autonomous_ai_robot/install/robot_perception/bin'
+[8.487s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_perception)
+[8.488s] INFO:colcon.colcon_core.shell:Creating package script '/home/jmaaix/autonomous_ai_robot/install/robot_perception/share/robot_perception/package.ps1'
+[8.489s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jmaaix/autonomous_ai_robot/install/robot_perception/share/robot_perception/package.dsv'
+[8.491s] INFO:colcon.colcon_core.shell:Creating package script '/home/jmaaix/autonomous_ai_robot/install/robot_perception/share/robot_perception/package.sh'
+[8.492s] INFO:colcon.colcon_core.shell:Creating package script '/home/jmaaix/autonomous_ai_robot/install/robot_perception/share/robot_perception/package.bash'
+[8.493s] INFO:colcon.colcon_core.shell:Creating package script '/home/jmaaix/autonomous_ai_robot/install/robot_perception/share/robot_perception/package.zsh'
+[8.494s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jmaaix/autonomous_ai_robot/install/robot_perception/share/colcon-core/packages/robot_perception)
+[8.496s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[8.497s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[8.498s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[8.498s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[8.511s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[8.511s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[8.511s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[8.540s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[8.540s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jmaaix/autonomous_ai_robot/install/local_setup.ps1'
+[8.543s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/jmaaix/autonomous_ai_robot/install/_local_setup_util_ps1.py'
+[8.546s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jmaaix/autonomous_ai_robot/install/setup.ps1'
+[8.549s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jmaaix/autonomous_ai_robot/install/local_setup.sh'
+[8.551s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/jmaaix/autonomous_ai_robot/install/_local_setup_util_sh.py'
+[8.554s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jmaaix/autonomous_ai_robot/install/setup.sh'
+[8.558s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jmaaix/autonomous_ai_robot/install/local_setup.bash'
+[8.561s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jmaaix/autonomous_ai_robot/install/setup.bash'
+[8.565s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jmaaix/autonomous_ai_robot/install/local_setup.zsh'
+[8.569s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jmaaix/autonomous_ai_robot/install/setup.zsh'

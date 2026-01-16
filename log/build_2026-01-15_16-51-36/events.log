@@ -1,0 +1,151 @@
+[0.000000] (-) TimerEvent: {}
+[0.002709] (robot_description) JobQueued: {'identifier': 'robot_description', 'dependencies': OrderedDict()}
+[0.002860] (robot_gazebo) JobQueued: {'identifier': 'robot_gazebo', 'dependencies': OrderedDict()}
+[0.002889] (robot_perception) JobQueued: {'identifier': 'robot_perception', 'dependencies': OrderedDict()}
+[0.002909] (robot_description) JobStarted: {'identifier': 'robot_description'}
+[0.087906] (robot_gazebo) JobStarted: {'identifier': 'robot_gazebo'}
+[0.097883] (-) TimerEvent: {}
+[0.123795] (robot_perception) JobStarted: {'identifier': 'robot_perception'}
+[0.198988] (-) TimerEvent: {}
+[0.299917] (-) TimerEvent: {}
+[0.401308] (-) TimerEvent: {}
+[0.502336] (-) TimerEvent: {}
+[0.603873] (-) TimerEvent: {}
+[0.706445] (-) TimerEvent: {}
+[0.808128] (-) TimerEvent: {}
+[0.910030] (-) TimerEvent: {}
+[1.011641] (-) TimerEvent: {}
+[1.117711] (-) TimerEvent: {}
+[1.219027] (-) TimerEvent: {}
+[1.320268] (-) TimerEvent: {}
+[1.421318] (-) TimerEvent: {}
+[1.522835] (-) TimerEvent: {}
+[1.624936] (-) TimerEvent: {}
+[1.726837] (-) TimerEvent: {}
+[1.828707] (-) TimerEvent: {}
+[1.931626] (-) TimerEvent: {}
+[2.032485] (-) TimerEvent: {}
+[2.133263] (-) TimerEvent: {}
+[2.234263] (-) TimerEvent: {}
+[2.335196] (-) TimerEvent: {}
+[2.436169] (-) TimerEvent: {}
+[2.537028] (-) TimerEvent: {}
+[2.639079] (-) TimerEvent: {}
+[2.740748] (-) TimerEvent: {}
+[2.842881] (-) TimerEvent: {}
+[2.944563] (-) TimerEvent: {}
+[3.045908] (-) TimerEvent: {}
+[3.148443] (-) TimerEvent: {}
+[3.250160] (-) TimerEvent: {}
+[3.351332] (-) TimerEvent: {}
+[3.452384] (-) TimerEvent: {}
+[3.553636] (-) TimerEvent: {}
+[3.655911] (-) TimerEvent: {}
+[3.756675] (-) TimerEvent: {}
+[3.857903] (-) TimerEvent: {}
+[3.959203] (-) TimerEvent: {}
+[4.060101] (-) TimerEvent: {}
+[4.161284] (-) TimerEvent: {}
+[4.262289] (-) TimerEvent: {}
+[4.363214] (-) TimerEvent: {}
+[4.464620] (-) TimerEvent: {}
+[4.565649] (-) TimerEvent: {}
+[4.666406] (-) TimerEvent: {}
+[4.767510] (-) TimerEvent: {}
+[4.869008] (-) TimerEvent: {}
+[4.970164] (-) TimerEvent: {}
+[5.072431] (-) TimerEvent: {}
+[5.174275] (-) TimerEvent: {}
+[5.276320] (-) TimerEvent: {}
+[5.378632] (-) TimerEvent: {}
+[5.394361] (robot_perception) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/robot_perception', 'build', '--build-base', '/home/jmaaix/autonomous_ai_robot/build/robot_perception/build', 'install', '--record', '/home/jmaaix/autonomous_ai_robot/build/robot_perception/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/jmaaix/autonomous_ai_robot/src/robot_perception', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'en_US:', 'USER': 'jmaaix', 'LC_TIME': 'ar_TN.UTF-8', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/jmaaix', 'OLDPWD': '/home/jmaaix/autonomous_ai_robot/src/robot_perception/robot_perception', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'ar_TN.UTF-8', 'SYSTEMD_EXEC_PID': '1906', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/jmaaix/ros2_ws/install:/home/jmaaix/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'jmaaix', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'jmaaix', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/jmaaix:@/tmp/.ICE-unix/1509,unix/jmaaix:/tmp/.ICE-unix/1509', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'ar_TN.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/732bd8ec_5114_40f5_ae00_1647870617fe', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'ar_TN.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.K8DEJ3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.564', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/jmaaix/ros2_ws/install/my_robot_teleop:/home/jmaaix/ros2_ws/install/my_robot_description:/home/jmaaix/ros2_ws/install/my_robot_controller:/home/jmaaix/ros2_ws/install/linux_basics_project:/home/jmaaix/install/my_robot_teleop:/home/jmaaix/install/my_robot_description:/home/jmaaix/install/my_robot_controller:/home/jmaaix/install/linux_basics_project:/opt/ros/humble', 'SHELL': '/bin/bash', 'LC_NAME': 'ar_TN.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'ar_TN.UTF-8', 'LC_IDENTIFICATION': 'ar_TN.UTF-8', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/jmaaix/autonomous_ai_robot/build/robot_perception', 'TURTLEBOT3_MODEL': 'burger', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/jmaaix/autonomous_ai_robot/build/robot_perception/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jmaaix/autonomous_ai_robot/install/robot_perception/lib/python3.10/site-packages:/home/jmaaix/ros2_ws/install/my_robot_teleop/lib/python3.10/site-packages:/home/jmaaix/ros2_ws/install/my_robot_description/lib/python3.10/site-packages:/home/jmaaix/ros2_ws/install/linux_basics_project/lib/python3.10/site-packages:/home/jmaaix/install/my_robot_teleop/lib/python3.10/site-packages:/home/jmaaix/install/my_robot_description/lib/python3.10/site-packages:/home/jmaaix/install/linux_basics_project/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'ar_TN.UTF-8', 'LC_PAPER': 'ar_TN.UTF-8', 'COLCON': '1', 'VTE_VERSION': '6800', 'CMAKE_PREFIX_PATH': '/home/jmaaix/ros2_ws/install/my_robot_controller:/home/jmaaix/install/my_robot_controller'}, 'shell': False}
+[5.444720] (robot_description) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/robot_description', 'build', '--build-base', '/home/jmaaix/autonomous_ai_robot/build/robot_description/build', 'install', '--record', '/home/jmaaix/autonomous_ai_robot/build/robot_description/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/jmaaix/autonomous_ai_robot/src/robot_description', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'en_US:', 'USER': 'jmaaix', 'LC_TIME': 'ar_TN.UTF-8', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/jmaaix', 'OLDPWD': '/home/jmaaix/autonomous_ai_robot/src/robot_perception/robot_perception', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'ar_TN.UTF-8', 'SYSTEMD_EXEC_PID': '1906', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/jmaaix/ros2_ws/install:/home/jmaaix/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'jmaaix', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'jmaaix', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/jmaaix:@/tmp/.ICE-unix/1509,unix/jmaaix:/tmp/.ICE-unix/1509', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'ar_TN.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/732bd8ec_5114_40f5_ae00_1647870617fe', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'ar_TN.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.K8DEJ3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.564', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/jmaaix/ros2_ws/install/my_robot_teleop:/home/jmaaix/ros2_ws/install/my_robot_description:/home/jmaaix/ros2_ws/install/my_robot_controller:/home/jmaaix/ros2_ws/install/linux_basics_project:/home/jmaaix/install/my_robot_teleop:/home/jmaaix/install/my_robot_description:/home/jmaaix/install/my_robot_controller:/home/jmaaix/install/linux_basics_project:/opt/ros/humble', 'SHELL': '/bin/bash', 'LC_NAME': 'ar_TN.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'ar_TN.UTF-8', 'LC_IDENTIFICATION': 'ar_TN.UTF-8', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/jmaaix/autonomous_ai_robot/build/robot_description', 'TURTLEBOT3_MODEL': 'burger', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/jmaaix/autonomous_ai_robot/build/robot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jmaaix/autonomous_ai_robot/install/robot_description/lib/python3.10/site-packages:/home/jmaaix/ros2_ws/install/my_robot_teleop/lib/python3.10/site-packages:/home/jmaaix/ros2_ws/install/my_robot_description/lib/python3.10/site-packages:/home/jmaaix/ros2_ws/install/linux_basics_project/lib/python3.10/site-packages:/home/jmaaix/install/my_robot_teleop/lib/python3.10/site-packages:/home/jmaaix/install/my_robot_description/lib/python3.10/site-packages:/home/jmaaix/install/linux_basics_project/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'ar_TN.UTF-8', 'LC_PAPER': 'ar_TN.UTF-8', 'COLCON': '1', 'VTE_VERSION': '6800', 'CMAKE_PREFIX_PATH': '/home/jmaaix/ros2_ws/install/my_robot_controller:/home/jmaaix/install/my_robot_controller'}, 'shell': False}
+[5.451833] (robot_gazebo) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/robot_gazebo', 'build', '--build-base', '/home/jmaaix/autonomous_ai_robot/build/robot_gazebo/build', 'install', '--record', '/home/jmaaix/autonomous_ai_robot/build/robot_gazebo/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/jmaaix/autonomous_ai_robot/src/robot_gazebo', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'en_US:', 'USER': 'jmaaix', 'LC_TIME': 'ar_TN.UTF-8', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/jmaaix', 'OLDPWD': '/home/jmaaix/autonomous_ai_robot/src/robot_perception/robot_perception', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'ar_TN.UTF-8', 'SYSTEMD_EXEC_PID': '1906', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/jmaaix/ros2_ws/install:/home/jmaaix/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'jmaaix', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'jmaaix', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/jmaaix:@/tmp/.ICE-unix/1509,unix/jmaaix:/tmp/.ICE-unix/1509', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'ar_TN.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/732bd8ec_5114_40f5_ae00_1647870617fe', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'ar_TN.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.K8DEJ3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.564', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/jmaaix/ros2_ws/install/my_robot_teleop:/home/jmaaix/ros2_ws/install/my_robot_description:/home/jmaaix/ros2_ws/install/my_robot_controller:/home/jmaaix/ros2_ws/install/linux_basics_project:/home/jmaaix/install/my_robot_teleop:/home/jmaaix/install/my_robot_description:/home/jmaaix/install/my_robot_controller:/home/jmaaix/install/linux_basics_project:/opt/ros/humble', 'SHELL': '/bin/bash', 'LC_NAME': 'ar_TN.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'ar_TN.UTF-8', 'LC_IDENTIFICATION': 'ar_TN.UTF-8', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/jmaaix/autonomous_ai_robot/build/robot_gazebo', 'TURTLEBOT3_MODEL': 'burger', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/jmaaix/autonomous_ai_robot/build/robot_gazebo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jmaaix/autonomous_ai_robot/install/robot_gazebo/lib/python3.10/site-packages:/home/jmaaix/ros2_ws/install/my_robot_teleop/lib/python3.10/site-packages:/home/jmaaix/ros2_ws/install/my_robot_description/lib/python3.10/site-packages:/home/jmaaix/ros2_ws/install/linux_basics_project/lib/python3.10/site-packages:/home/jmaaix/install/my_robot_teleop/lib/python3.10/site-packages:/home/jmaaix/install/my_robot_description/lib/python3.10/site-packages:/home/jmaaix/install/linux_basics_project/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'ar_TN.UTF-8', 'LC_PAPER': 'ar_TN.UTF-8', 'COLCON': '1', 'VTE_VERSION': '6800', 'CMAKE_PREFIX_PATH': '/home/jmaaix/ros2_ws/install/my_robot_controller:/home/jmaaix/install/my_robot_controller'}, 'shell': False}
+[5.479807] (-) TimerEvent: {}
+[5.581342] (-) TimerEvent: {}
+[5.683461] (-) TimerEvent: {}
+[5.784771] (-) TimerEvent: {}
+[5.886309] (-) TimerEvent: {}
+[5.987814] (-) TimerEvent: {}
+[6.088887] (-) TimerEvent: {}
+[6.171716] (robot_perception) StdoutLine: {'line': b'running egg_info\n'}
+[6.175563] (robot_perception) StdoutLine: {'line': b'creating ../../build/robot_perception/robot_perception.egg-info\n'}
+[6.176574] (robot_perception) StdoutLine: {'line': b'writing ../../build/robot_perception/robot_perception.egg-info/PKG-INFO\n'}
+[6.177580] (robot_perception) StdoutLine: {'line': b'writing dependency_links to ../../build/robot_perception/robot_perception.egg-info/dependency_links.txt\n'}
+[6.177879] (robot_perception) StdoutLine: {'line': b'writing entry points to ../../build/robot_perception/robot_perception.egg-info/entry_points.txt\n'}
+[6.178012] (robot_perception) StdoutLine: {'line': b'writing requirements to ../../build/robot_perception/robot_perception.egg-info/requires.txt\n'}
+[6.182153] (robot_perception) StdoutLine: {'line': b'writing top-level names to ../../build/robot_perception/robot_perception.egg-info/top_level.txt\n'}
+[6.183089] (robot_gazebo) StdoutLine: {'line': b'running egg_info\n'}
+[6.183678] (robot_perception) StdoutLine: {'line': b"writing manifest file '../../build/robot_perception/robot_perception.egg-info/SOURCES.txt'\n"}
+[6.185474] (robot_gazebo) StdoutLine: {'line': b'writing ../../build/robot_gazebo/robot_gazebo.egg-info/PKG-INFO\n'}
+[6.189800] (robot_gazebo) StdoutLine: {'line': b'writing dependency_links to ../../build/robot_gazebo/robot_gazebo.egg-info/dependency_links.txt\n'}
+[6.190730] (-) TimerEvent: {}
+[6.191955] (robot_perception) StdoutLine: {'line': b"reading manifest file '../../build/robot_perception/robot_perception.egg-info/SOURCES.txt'\n"}
+[6.194348] (robot_gazebo) StdoutLine: {'line': b'writing entry points to ../../build/robot_gazebo/robot_gazebo.egg-info/entry_points.txt\n'}
+[6.197379] (robot_gazebo) StdoutLine: {'line': b'writing requirements to ../../build/robot_gazebo/robot_gazebo.egg-info/requires.txt\n'}
+[6.197803] (robot_gazebo) StdoutLine: {'line': b'writing top-level names to ../../build/robot_gazebo/robot_gazebo.egg-info/top_level.txt\n'}
+[6.197922] (robot_perception) StdoutLine: {'line': b"writing manifest file '../../build/robot_perception/robot_perception.egg-info/SOURCES.txt'\n"}
+[6.198049] (robot_perception) StdoutLine: {'line': b'running build\n'}
+[6.198251] (robot_perception) StdoutLine: {'line': b'running build_py\n'}
+[6.198312] (robot_perception) StdoutLine: {'line': b'creating /home/jmaaix/autonomous_ai_robot/build/robot_perception/build\n'}
+[6.198361] (robot_perception) StdoutLine: {'line': b'creating /home/jmaaix/autonomous_ai_robot/build/robot_perception/build/lib\n'}
+[6.198407] (robot_perception) StdoutLine: {'line': b'creating /home/jmaaix/autonomous_ai_robot/build/robot_perception/build/lib/robot_perception\n'}
+[6.198454] (robot_perception) StdoutLine: {'line': b'copying robot_perception/__init__.py -> /home/jmaaix/autonomous_ai_robot/build/robot_perception/build/lib/robot_perception\n'}
+[6.198504] (robot_perception) StdoutLine: {'line': b'running install\n'}
+[6.198551] (robot_perception) StdoutLine: {'line': b'running install_lib\n'}
+[6.201646] (robot_gazebo) StdoutLine: {'line': b"reading manifest file '../../build/robot_gazebo/robot_gazebo.egg-info/SOURCES.txt'\n"}
+[6.205688] (robot_perception) StdoutLine: {'line': b'creating /home/jmaaix/autonomous_ai_robot/install/robot_perception/lib/python3.10/site-packages/robot_perception\n'}
+[6.206221] (robot_perception) StdoutLine: {'line': b'copying /home/jmaaix/autonomous_ai_robot/build/robot_perception/build/lib/robot_perception/__init__.py -> /home/jmaaix/autonomous_ai_robot/install/robot_perception/lib/python3.10/site-packages/robot_perception\n'}
+[6.206663] (robot_perception) StdoutLine: {'line': b'byte-compiling /home/jmaaix/autonomous_ai_robot/install/robot_perception/lib/python3.10/site-packages/robot_perception/__init__.py to __init__.cpython-310.pyc\n'}
+[6.206818] (robot_perception) StdoutLine: {'line': b'running install_data\n'}
+[6.206938] (robot_perception) StdoutLine: {'line': b'creating /home/jmaaix/autonomous_ai_robot/install/robot_perception/share/ament_index\n'}
+[6.207033] (robot_perception) StdoutLine: {'line': b'creating /home/jmaaix/autonomous_ai_robot/install/robot_perception/share/ament_index/resource_index\n'}
+[6.207397] (robot_perception) StdoutLine: {'line': b'creating /home/jmaaix/autonomous_ai_robot/install/robot_perception/share/ament_index/resource_index/packages\n'}
+[6.207526] (robot_perception) StdoutLine: {'line': b'copying resource/robot_perception -> /home/jmaaix/autonomous_ai_robot/install/robot_perception/share/ament_index/resource_index/packages\n'}
+[6.207591] (robot_perception) StdoutLine: {'line': b'copying package.xml -> /home/jmaaix/autonomous_ai_robot/install/robot_perception/share/robot_perception\n'}
+[6.207650] (robot_perception) StdoutLine: {'line': b'running install_egg_info\n'}
+[6.207758] (robot_gazebo) StdoutLine: {'line': b"writing manifest file '../../build/robot_gazebo/robot_gazebo.egg-info/SOURCES.txt'\n"}
+[6.207859] (robot_gazebo) StdoutLine: {'line': b'running build\n'}
+[6.207926] (robot_gazebo) StdoutLine: {'line': b'running build_py\n'}
+[6.208894] (robot_gazebo) StdoutLine: {'line': b'running install\n'}
+[6.211245] (robot_gazebo) StdoutLine: {'line': b'running install_lib\n'}
+[6.213414] (robot_description) StdoutLine: {'line': b'running egg_info\n'}
+[6.214137] (robot_perception) StdoutLine: {'line': b'Copying ../../build/robot_perception/robot_perception.egg-info to /home/jmaaix/autonomous_ai_robot/install/robot_perception/lib/python3.10/site-packages/robot_perception-0.0.0-py3.10.egg-info\n'}
+[6.217967] (robot_description) StdoutLine: {'line': b'writing ../../build/robot_description/robot_description.egg-info/PKG-INFO\n'}
+[6.222659] (robot_perception) StdoutLine: {'line': b'running install_scripts\n'}
+[6.222977] (robot_gazebo) StdoutLine: {'line': b'running install_data\n'}
+[6.223338] (robot_gazebo) StdoutLine: {'line': b'running install_egg_info\n'}
+[6.223444] (robot_description) StdoutLine: {'line': b'writing dependency_links to ../../build/robot_description/robot_description.egg-info/dependency_links.txt\n'}
+[6.229127] (robot_description) StdoutLine: {'line': b'writing entry points to ../../build/robot_description/robot_description.egg-info/entry_points.txt\n'}
+[6.230645] (robot_description) StdoutLine: {'line': b'writing requirements to ../../build/robot_description/robot_description.egg-info/requires.txt\n'}
+[6.231123] (robot_description) StdoutLine: {'line': b'writing top-level names to ../../build/robot_description/robot_description.egg-info/top_level.txt\n'}
+[6.232304] (robot_gazebo) StdoutLine: {'line': b"removing '/home/jmaaix/autonomous_ai_robot/install/robot_gazebo/lib/python3.10/site-packages/robot_gazebo-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[6.232734] (robot_gazebo) StdoutLine: {'line': b'Copying ../../build/robot_gazebo/robot_gazebo.egg-info to /home/jmaaix/autonomous_ai_robot/install/robot_gazebo/lib/python3.10/site-packages/robot_gazebo-0.0.0-py3.10.egg-info\n'}
+[6.236684] (robot_gazebo) StdoutLine: {'line': b'running install_scripts\n'}
+[6.248248] (robot_description) StdoutLine: {'line': b"reading manifest file '../../build/robot_description/robot_description.egg-info/SOURCES.txt'\n"}
+[6.251521] (robot_description) StdoutLine: {'line': b"writing manifest file '../../build/robot_description/robot_description.egg-info/SOURCES.txt'\n"}
+[6.252788] (robot_description) StdoutLine: {'line': b'running build\n'}
+[6.254122] (robot_description) StdoutLine: {'line': b'running build_py\n'}
+[6.260747] (robot_description) StdoutLine: {'line': b'running install\n'}
+[6.261592] (robot_description) StdoutLine: {'line': b'running install_lib\n'}
+[6.269457] (robot_description) StdoutLine: {'line': b'running install_data\n'}
+[6.284179] (robot_description) StdoutLine: {'line': b'running install_egg_info\n'}
+[6.291415] (robot_description) StdoutLine: {'line': b"removing '/home/jmaaix/autonomous_ai_robot/install/robot_description/lib/python3.10/site-packages/robot_description-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[6.292300] (-) TimerEvent: {}
+[6.293377] (robot_description) StdoutLine: {'line': b'Copying ../../build/robot_description/robot_description.egg-info to /home/jmaaix/autonomous_ai_robot/install/robot_description/lib/python3.10/site-packages/robot_description-0.0.0-py3.10.egg-info\n'}
+[6.295032] (robot_perception) StdoutLine: {'line': b'Installing yolo_detector script to /home/jmaaix/autonomous_ai_robot/install/robot_perception/lib/robot_perception\n'}
+[6.296598] (robot_perception) StdoutLine: {'line': b"writing list of installed files to '/home/jmaaix/autonomous_ai_robot/build/robot_perception/install.log'\n"}
+[6.300988] (robot_description) StdoutLine: {'line': b'running install_scripts\n'}
+[6.305663] (robot_gazebo) StdoutLine: {'line': b"writing list of installed files to '/home/jmaaix/autonomous_ai_robot/build/robot_gazebo/install.log'\n"}
+[6.392726] (-) TimerEvent: {}
+[6.401539] (robot_description) StdoutLine: {'line': b"writing list of installed files to '/home/jmaaix/autonomous_ai_robot/build/robot_description/install.log'\n"}
+[6.493347] (-) TimerEvent: {}
+[6.501246] (robot_perception) CommandEnded: {'returncode': 0}
+[6.595764] (robot_perception) JobEnded: {'identifier': 'robot_perception', 'rc': 0}
+[6.605253] (-) TimerEvent: {}
+[6.606184] (robot_description) CommandEnded: {'returncode': 0}
+[6.651233] (robot_description) JobEnded: {'identifier': 'robot_description', 'rc': 0}
+[6.656268] (robot_gazebo) CommandEnded: {'returncode': 0}
+[6.706699] (-) TimerEvent: {}
+[6.725119] (robot_gazebo) JobEnded: {'identifier': 'robot_gazebo', 'rc': 0}
+[6.728145] (-) EventReactorShutdown: {}

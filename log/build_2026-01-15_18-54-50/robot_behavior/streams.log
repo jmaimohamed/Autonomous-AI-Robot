@@ -1,0 +1,21 @@
+[4.244s] Invoking command in '/home/jmaaix/autonomous_ai_robot/src/robot_behavior': PYTHONPATH=/home/jmaaix/autonomous_ai_robot/build/robot_behavior/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jmaaix/autonomous_ai_robot/install/robot_behavior/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_behavior build --build-base /home/jmaaix/autonomous_ai_robot/build/robot_behavior/build install --record /home/jmaaix/autonomous_ai_robot/build/robot_behavior/install.log --single-version-externally-managed install_data
+[5.814s] running egg_info
+[5.815s] writing ../../build/robot_behavior/robot_behavior.egg-info/PKG-INFO
+[5.817s] writing dependency_links to ../../build/robot_behavior/robot_behavior.egg-info/dependency_links.txt
+[5.820s] writing entry points to ../../build/robot_behavior/robot_behavior.egg-info/entry_points.txt
+[5.826s] writing requirements to ../../build/robot_behavior/robot_behavior.egg-info/requires.txt
+[5.826s] writing top-level names to ../../build/robot_behavior/robot_behavior.egg-info/top_level.txt
+[5.842s] reading manifest file '../../build/robot_behavior/robot_behavior.egg-info/SOURCES.txt'
+[5.849s] writing manifest file '../../build/robot_behavior/robot_behavior.egg-info/SOURCES.txt'
+[5.852s] running build
+[5.853s] running build_py
+[5.854s] running install
+[5.855s] running install_lib
+[5.862s] running install_data
+[5.862s] running install_egg_info
+[5.870s] removing '/home/jmaaix/autonomous_ai_robot/install/robot_behavior/lib/python3.10/site-packages/robot_behavior-0.0.0-py3.10.egg-info' (and everything under it)
+[5.871s] Copying ../../build/robot_behavior/robot_behavior.egg-info to /home/jmaaix/autonomous_ai_robot/install/robot_behavior/lib/python3.10/site-packages/robot_behavior-0.0.0-py3.10.egg-info
+[5.880s] running install_scripts
+[5.983s] Installing patrol_mission script to /home/jmaaix/autonomous_ai_robot/install/robot_behavior/lib/robot_behavior
+[5.983s] writing list of installed files to '/home/jmaaix/autonomous_ai_robot/build/robot_behavior/install.log'
+[6.228s] Invoked command in '/home/jmaaix/autonomous_ai_robot/src/robot_behavior' returned '0': PYTHONPATH=/home/jmaaix/autonomous_ai_robot/build/robot_behavior/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jmaaix/autonomous_ai_robot/install/robot_behavior/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_behavior build --build-base /home/jmaaix/autonomous_ai_robot/build/robot_behavior/build install --record /home/jmaaix/autonomous_ai_robot/build/robot_behavior/install.log --single-version-externally-managed install_data

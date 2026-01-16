@@ -1,0 +1,36 @@
+[2.736s] Invoking command in '/home/jmaaix/autonomous_ai_robot/src/robot_gazebo': PYTHONPATH=/home/jmaaix/autonomous_ai_robot/build/robot_gazebo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jmaaix/autonomous_ai_robot/install/robot_gazebo/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_gazebo build --build-base /home/jmaaix/autonomous_ai_robot/build/robot_gazebo/build install --record /home/jmaaix/autonomous_ai_robot/build/robot_gazebo/install.log --single-version-externally-managed install_data
+[3.868s] running egg_info
+[3.870s] creating ../../build/robot_gazebo/robot_gazebo.egg-info
+[3.873s] writing ../../build/robot_gazebo/robot_gazebo.egg-info/PKG-INFO
+[3.875s] writing dependency_links to ../../build/robot_gazebo/robot_gazebo.egg-info/dependency_links.txt
+[3.877s] writing entry points to ../../build/robot_gazebo/robot_gazebo.egg-info/entry_points.txt
+[3.878s] writing requirements to ../../build/robot_gazebo/robot_gazebo.egg-info/requires.txt
+[3.878s] writing top-level names to ../../build/robot_gazebo/robot_gazebo.egg-info/top_level.txt
+[3.879s] writing manifest file '../../build/robot_gazebo/robot_gazebo.egg-info/SOURCES.txt'
+[3.885s] reading manifest file '../../build/robot_gazebo/robot_gazebo.egg-info/SOURCES.txt'
+[3.888s] writing manifest file '../../build/robot_gazebo/robot_gazebo.egg-info/SOURCES.txt'
+[3.890s] running build
+[3.891s] running build_py
+[3.891s] creating /home/jmaaix/autonomous_ai_robot/build/robot_gazebo/build
+[3.891s] creating /home/jmaaix/autonomous_ai_robot/build/robot_gazebo/build/lib
+[3.893s] creating /home/jmaaix/autonomous_ai_robot/build/robot_gazebo/build/lib/robot_gazebo
+[3.894s] copying robot_gazebo/__init__.py -> /home/jmaaix/autonomous_ai_robot/build/robot_gazebo/build/lib/robot_gazebo
+[3.895s] running install
+[3.896s] running install_lib
+[3.903s] creating /home/jmaaix/autonomous_ai_robot/install/robot_gazebo/lib/python3.10/site-packages/robot_gazebo
+[3.904s] copying /home/jmaaix/autonomous_ai_robot/build/robot_gazebo/build/lib/robot_gazebo/__init__.py -> /home/jmaaix/autonomous_ai_robot/install/robot_gazebo/lib/python3.10/site-packages/robot_gazebo
+[3.905s] byte-compiling /home/jmaaix/autonomous_ai_robot/install/robot_gazebo/lib/python3.10/site-packages/robot_gazebo/__init__.py to __init__.cpython-310.pyc
+[3.907s] running install_data
+[3.908s] creating /home/jmaaix/autonomous_ai_robot/install/robot_gazebo/share/ament_index
+[3.909s] creating /home/jmaaix/autonomous_ai_robot/install/robot_gazebo/share/ament_index/resource_index
+[3.911s] creating /home/jmaaix/autonomous_ai_robot/install/robot_gazebo/share/ament_index/resource_index/packages
+[3.911s] copying resource/robot_gazebo -> /home/jmaaix/autonomous_ai_robot/install/robot_gazebo/share/ament_index/resource_index/packages
+[3.912s] copying package.xml -> /home/jmaaix/autonomous_ai_robot/install/robot_gazebo/share/robot_gazebo
+[3.913s] creating /home/jmaaix/autonomous_ai_robot/install/robot_gazebo/share/robot_gazebo/launch
+[3.914s] copying launch/gazebo.launch.py -> /home/jmaaix/autonomous_ai_robot/install/robot_gazebo/share/robot_gazebo/launch
+[3.914s] creating /home/jmaaix/autonomous_ai_robot/install/robot_gazebo/share/robot_gazebo/worlds
+[3.915s] running install_egg_info
+[3.936s] Copying ../../build/robot_gazebo/robot_gazebo.egg-info to /home/jmaaix/autonomous_ai_robot/install/robot_gazebo/lib/python3.10/site-packages/robot_gazebo-0.0.0-py3.10.egg-info
+[3.946s] running install_scripts
+[4.069s] writing list of installed files to '/home/jmaaix/autonomous_ai_robot/build/robot_gazebo/install.log'
+[4.176s] Invoked command in '/home/jmaaix/autonomous_ai_robot/src/robot_gazebo' returned '0': PYTHONPATH=/home/jmaaix/autonomous_ai_robot/build/robot_gazebo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jmaaix/autonomous_ai_robot/install/robot_gazebo/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_gazebo build --build-base /home/jmaaix/autonomous_ai_robot/build/robot_gazebo/build install --record /home/jmaaix/autonomous_ai_robot/build/robot_gazebo/install.log --single-version-externally-managed install_data

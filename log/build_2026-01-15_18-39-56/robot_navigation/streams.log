@@ -1,0 +1,20 @@
+[6.075s] Invoking command in '/home/jmaaix/autonomous_ai_robot/src/robot_navigation': PYTHONPATH=/home/jmaaix/autonomous_ai_robot/build/robot_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jmaaix/autonomous_ai_robot/install/robot_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_navigation build --build-base /home/jmaaix/autonomous_ai_robot/build/robot_navigation/build install --record /home/jmaaix/autonomous_ai_robot/build/robot_navigation/install.log --single-version-externally-managed install_data
+[6.658s] running egg_info
+[6.661s] writing ../../build/robot_navigation/robot_navigation.egg-info/PKG-INFO
+[6.661s] writing dependency_links to ../../build/robot_navigation/robot_navigation.egg-info/dependency_links.txt
+[6.662s] writing entry points to ../../build/robot_navigation/robot_navigation.egg-info/entry_points.txt
+[6.663s] writing requirements to ../../build/robot_navigation/robot_navigation.egg-info/requires.txt
+[6.664s] writing top-level names to ../../build/robot_navigation/robot_navigation.egg-info/top_level.txt
+[6.668s] reading manifest file '../../build/robot_navigation/robot_navigation.egg-info/SOURCES.txt'
+[6.669s] writing manifest file '../../build/robot_navigation/robot_navigation.egg-info/SOURCES.txt'
+[6.670s] running build
+[6.670s] running build_py
+[6.671s] running install
+[6.671s] running install_lib
+[6.674s] running install_data
+[6.674s] running install_egg_info
+[6.679s] removing '/home/jmaaix/autonomous_ai_robot/install/robot_navigation/lib/python3.10/site-packages/robot_navigation-0.0.0-py3.10.egg-info' (and everything under it)
+[6.680s] Copying ../../build/robot_navigation/robot_navigation.egg-info to /home/jmaaix/autonomous_ai_robot/install/robot_navigation/lib/python3.10/site-packages/robot_navigation-0.0.0-py3.10.egg-info
+[6.682s] running install_scripts
+[6.759s] writing list of installed files to '/home/jmaaix/autonomous_ai_robot/build/robot_navigation/install.log'
+[6.846s] Invoked command in '/home/jmaaix/autonomous_ai_robot/src/robot_navigation' returned '0': PYTHONPATH=/home/jmaaix/autonomous_ai_robot/build/robot_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jmaaix/autonomous_ai_robot/install/robot_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_navigation build --build-base /home/jmaaix/autonomous_ai_robot/build/robot_navigation/build install --record /home/jmaaix/autonomous_ai_robot/build/robot_navigation/install.log --single-version-externally-managed install_data

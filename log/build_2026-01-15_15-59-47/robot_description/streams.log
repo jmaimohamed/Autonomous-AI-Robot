@@ -1,0 +1,22 @@
+[0.963s] Invoking command in '/home/jmaaix/autonomous_ai_robot/src/robot_description': PYTHONPATH=/home/jmaaix/autonomous_ai_robot/build/robot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jmaaix/autonomous_ai_robot/install/robot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_description build --build-base /home/jmaaix/autonomous_ai_robot/build/robot_description/build install --record /home/jmaaix/autonomous_ai_robot/build/robot_description/install.log --single-version-externally-managed install_data
+[1.250s] running egg_info
+[1.251s] writing ../../build/robot_description/robot_description.egg-info/PKG-INFO
+[1.253s] writing dependency_links to ../../build/robot_description/robot_description.egg-info/dependency_links.txt
+[1.255s] writing entry points to ../../build/robot_description/robot_description.egg-info/entry_points.txt
+[1.255s] writing requirements to ../../build/robot_description/robot_description.egg-info/requires.txt
+[1.256s] writing top-level names to ../../build/robot_description/robot_description.egg-info/top_level.txt
+[1.259s] reading manifest file '../../build/robot_description/robot_description.egg-info/SOURCES.txt'
+[1.261s] writing manifest file '../../build/robot_description/robot_description.egg-info/SOURCES.txt'
+[1.262s] running build
+[1.263s] running build_py
+[1.264s] running install
+[1.264s] running install_lib
+[1.266s] running install_data
+[1.266s] copying launch/display.launch.py -> /home/jmaaix/autonomous_ai_robot/install/robot_description/share/robot_description/launch
+[1.267s] copying urdf/robot.urdf.xacro -> /home/jmaaix/autonomous_ai_robot/install/robot_description/share/robot_description/urdf
+[1.267s] running install_egg_info
+[1.271s] removing '/home/jmaaix/autonomous_ai_robot/install/robot_description/lib/python3.10/site-packages/robot_description-0.0.0-py3.10.egg-info' (and everything under it)
+[1.271s] Copying ../../build/robot_description/robot_description.egg-info to /home/jmaaix/autonomous_ai_robot/install/robot_description/lib/python3.10/site-packages/robot_description-0.0.0-py3.10.egg-info
+[1.272s] running install_scripts
+[1.301s] writing list of installed files to '/home/jmaaix/autonomous_ai_robot/build/robot_description/install.log'
+[1.342s] Invoked command in '/home/jmaaix/autonomous_ai_robot/src/robot_description' returned '0': PYTHONPATH=/home/jmaaix/autonomous_ai_robot/build/robot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jmaaix/autonomous_ai_robot/install/robot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_description build --build-base /home/jmaaix/autonomous_ai_robot/build/robot_description/build install --record /home/jmaaix/autonomous_ai_robot/build/robot_description/install.log --single-version-externally-managed install_data

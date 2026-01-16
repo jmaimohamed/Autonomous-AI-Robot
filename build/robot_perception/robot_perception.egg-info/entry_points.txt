@@ -1,0 +1,3 @@
+[console_scripts]
+yolo_detector = robot_perception.yolo_detector:main
+
